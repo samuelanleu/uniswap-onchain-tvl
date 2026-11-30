@@ -1,0 +1,14 @@
+{
+  "name": "uniswap-onchain-tvl",
+  "version": "0.1.0",
+  "description": "Measure Uniswap v3 and v4 pool TVL from the chain instead of the subgraph.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "bin": { "uniswap-onchain-tvl": "bin/cli.js" },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/offline.test.js" },
+  "keywords": ["uniswap", "uniswap-v3", "uniswap-v4", "tvl", "liquidity", "defi", "subgraph"],
+  "license": "MIT",
+  "homepage": "https://bamboo-capital.pages.dev"
+}
